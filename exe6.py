@@ -1,0 +1,5 @@
+p1 = input("PALAVRA 1: ")
+p2 = input("PALAVRA 2: ")
+p3 = input("PALAVRA 3: ")
+p4 = input("PALAVRA 4: ")
+print(p1, p2, p3, p4)
